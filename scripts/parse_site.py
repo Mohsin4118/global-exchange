@@ -6,6 +6,8 @@ import sys
 from html.parser import HTMLParser
 
 
+import utils.transport
+import utils.session
 class TextExtractor(HTMLParser):
     def __init__(self):
         super().__init__()
